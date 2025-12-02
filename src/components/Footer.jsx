@@ -1,0 +1,2 @@
+import React from 'react';
+export default function Footer(){return(<footer className="footer"><div className="container">© {new Date().getFullYear()} Raj Sharma — Built with React & Vite</div></footer>)}
