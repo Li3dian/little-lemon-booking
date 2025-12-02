@@ -1,4 +1,4 @@
-# Raj Sharma — React Portfolio (Final)
+# Lidian Bregman — React Portfolio (Final)
 Install deps and run:
 ```
 npm install
